@@ -8,24 +8,39 @@ public class PalindromeCheckerApp {
                 // Program starts
 
                 // Hardcoded string
-                String original = "level";
-                String reversed = "";
+                String text = "radar";
 
-                // Reverse string using for loop
-                for (int i = original.length() - 1; i >= 0; i--) {
-                    reversed = reversed + original.charAt(i);  // String concatenation
+                // Convert string to char array
+                char[] characters = text.toCharArray();
+
+                // Two-pointer approach
+                int start = 0;
+                int end = characters.length - 1;
+                boolean isPalindrome = true;
+
+                while (start < end) {
+
+                    // Compare start & end characters
+                    if (characters[start] != characters[end]) {
+                        isPalindrome = false;
+                        break;
+                    }
+
+                    start++;
+                    end--;
                 }
 
-                // Compare original and reversed using equals()
-                if (original.equals(reversed)) {
-                    System.out.println("\"" + original + "\" is a palindrome.");
+                // Display result
+                if (isPalindrome) {
+                    System.out.println("\"" + text + "\" is a palindrome.");
                 } else {
-                    System.out.println("\"" + original + "\" is not a palindrome.");
+                    System.out.println("\"" + text + "\" is not a palindrome.");
                 }
 
                 // Program exits
             }
         }
+
 
 
 
