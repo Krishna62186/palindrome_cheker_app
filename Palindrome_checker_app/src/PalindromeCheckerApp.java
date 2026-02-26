@@ -1,12 +1,17 @@
-import java.util.Scanner;
-
-public class PalindromeCheckerApp {
+import java.util.*;
+        class PalindromeCheckerApp{
     public static void main(String[] args){
-        Scanner sc = new Scanner(System.in);
-        String input = sc.nextLine();
-        String reverse = input;
-        void swap(int j = )
-        for(int i = )
-    }
+        System.out.println("welcome to the palindrome checker app");
+        System.out.println("this is description of this app");
+        System.out.println("this app is ued to check the if the string is  the string is paindrome or not ");
+        System.out.println("@author Developer");
+        System.out.println("@version 1.0");
+            }
 
-}
+        }
+
+
+
+
+
+
