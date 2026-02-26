@@ -2,11 +2,30 @@ import java.util.Scanner;
 
 public class PalindromeCheckerApp {
     public static void main(String[] args){
-        Scanner sc = new Scanner(System.in);
-        String input = sc.nextLine();
-        String reverse = input;
-        void swap(int j = )
-        for(int i = )
-    }
 
-}
+
+
+                // Program starts
+
+                // Hardcoded string
+                String original = "level";
+                String reversed = "";
+
+                // Reverse string using for loop
+                for (int i = original.length() - 1; i >= 0; i--) {
+                    reversed = reversed + original.charAt(i);  // String concatenation
+                }
+
+                // Compare original and reversed using equals()
+                if (original.equals(reversed)) {
+                    System.out.println("\"" + original + "\" is a palindrome.");
+                } else {
+                    System.out.println("\"" + original + "\" is not a palindrome.");
+                }
+
+                // Program exits
+            }
+        }
+
+
+
